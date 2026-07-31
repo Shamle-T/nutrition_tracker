@@ -1,0 +1,89 @@
+Nutrition Tracker - Remaining Work
+
+Current status
+- Expo React Native app scaffold is in place.
+- Scan and manual search flows exist.
+- History tab with delete support exists.
+- Sinhala names are shown beside English names for supported produce.
+- Bundled nutrition catalog exists with source metadata.
+- Google Cloud Vision integration scaffold exists through a backend proxy.
+- App icon path is configured in app.json.
+
+Immediate tasks
+1. Configure Google Cloud Vision
+- Create a Google Cloud project.
+- Enable the Cloud Vision API.
+- Create a restricted API key for Vision only.
+- Set GOOGLE_CLOUD_VISION_API_KEY before running the backend.
+- Start the backend with: npm run vision:server
+
+2. Point the mobile app to the backend
+- Update src/config/vision.ts
+- Replace http://localhost:8787 with the computer's LAN IP address for phone testing.
+- Confirm phone and computer can reach each other on the same network.
+
+3. Test real recognition end-to-end
+- Verify the app sends captured images to the backend.
+- Verify Google Vision returns labels.
+- Verify labels map correctly to banana, spinach, carrot, long beans, and apple.
+- Verify fallback behavior when Vision is unavailable.
+
+4. Improve recognition quality
+- Add better mapping rules in src/utils/produce-mapping.ts
+- Handle low-confidence results explicitly.
+- Add a user confirmation step when multiple foods are plausible.
+- Add an "unknown food" state instead of forcing a fallback result.
+
+5. Make nutrition data truly production-grade
+- Replace static bundled nutrition values with a trusted structured data source pipeline.
+- Keep common foods locally in the bundled catalog.
+- Add API fallback for uncommon foods.
+- Store source IDs or retrieval metadata for fetched foods.
+- Distinguish raw vs cooked nutrition where relevant.
+
+6. Make food images production-ready
+- Replace remote referenceImageUrl values with optimized local bundled assets.
+- Create assets/produce/ for local food images.
+- Compress and resize all produce images.
+- Use local reference images in history and report views.
+
+7. Improve persistence
+- Persist scan history locally so it survives app reloads.
+- Persist user preferences if needed.
+- Consider SQLite or AsyncStorage depending on data complexity.
+
+8. Harden the backend
+- Move the Vision backend from local-only development to a deployed HTTPS service.
+- Add request validation.
+- Add rate limiting.
+- Add logging and error monitoring.
+- Restrict CORS appropriately for production.
+
+9. Improve mobile testing flow
+- Use an Expo development build instead of relying only on Expo Go.
+- Build Android internal test builds through EAS.
+- Test iPhone installation path if iOS delivery is required.
+
+10. UI polish remaining
+- Recheck history-card spacing on real devices.
+- Decide whether history should show captured image or clean reference image in all cases.
+- Decide whether section headers should also use the branded font.
+- Verify icon rendering on Android adaptive icon surfaces.
+
+11. Accessibility and UX
+- Do not rely on color alone for potassium status.
+- Add text or icon reinforcement for High, Moderate, and Low.
+- Review font sizes and contrast for readability.
+- Add empty/error states for backend failure and no-match recognition.
+
+12. Content review
+- Review Sinhala names with a native speaker if accuracy matters for release.
+- Review produce descriptions for factual consistency.
+- Review potassium thresholds for Low, Moderate, and High labeling.
+
+Suggested next implementation order
+1. Configure and test Google Cloud Vision backend.
+2. Fix label mapping and low-confidence handling.
+3. Add persistent history.
+4. Replace remote produce images with local assets.
+5. Add nutrition API fallback for unsupported foods.

@@ -1,0 +1,157 @@
+[
+  {
+    "id": "banana",
+    "name": "Banana",
+    "sinhalaName": "කෙසෙල්",
+    "scientificName": "Musa acuminata",
+    "referenceImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ripe-bananas.jpg?width=640",
+    "category": "Fruit",
+    "origin": "Common in Malaysia, India, Ecuador, and the Philippines",
+    "description": "Bananas are soft, starchy fruits with natural sugars and a strong potassium profile, making them a common reference food for electrolyte intake.",
+    "colorHint": "yellow",
+    "potassiumLevel": "High",
+    "potassiumMgPer100g": 358,
+    "potassiumMgPerServing": 422,
+    "servingSize": "1 medium banana",
+    "confidenceRange": [0.91, 0.98],
+    "nutritionPer100g": {
+      "calories": 89,
+      "carbohydrates": 22.8,
+      "protein": 1.1,
+      "fat": 0.3,
+      "fiber": 2.6,
+      "sugar": 12.2
+    },
+    "vitamins": ["Vitamin B6", "Vitamin C"],
+    "minerals": ["Potassium", "Magnesium", "Manganese"],
+    "source": {
+      "name": "USDA FoodData Central",
+      "url": "https://fdc.nal.usda.gov/",
+      "basis": "Per 100 g, raw edible portion unless serving note is shown separately"
+    }
+  },
+  {
+    "id": "spinach",
+    "name": "Spinach",
+    "sinhalaName": "නිවිති",
+    "scientificName": "Spinacia oleracea",
+    "referenceImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Spinach.JPG?width=640",
+    "category": "Vegetable",
+    "origin": "Widely grown in Asia, Europe, and North America",
+    "description": "Spinach is a leafy vegetable with a dense micronutrient profile. It offers substantial potassium with very low calories.",
+    "colorHint": "green",
+    "potassiumLevel": "High",
+    "potassiumMgPer100g": 558,
+    "potassiumMgPerServing": 334,
+    "servingSize": "1 cup cooked spinach",
+    "confidenceRange": [0.84, 0.94],
+    "nutritionPer100g": {
+      "calories": 23,
+      "carbohydrates": 3.6,
+      "protein": 2.9,
+      "fat": 0.4,
+      "fiber": 2.2,
+      "sugar": 0.4
+    },
+    "vitamins": ["Vitamin K", "Vitamin A", "Folate"],
+    "minerals": ["Potassium", "Iron", "Magnesium"],
+    "source": {
+      "name": "USDA FoodData Central",
+      "url": "https://fdc.nal.usda.gov/",
+      "basis": "Per 100 g, raw edible portion unless serving note is shown separately"
+    }
+  },
+  {
+    "id": "carrot",
+    "name": "Carrot",
+    "sinhalaName": "කැරට්",
+    "scientificName": "Daucus carota",
+    "referenceImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Carrots.jpg?width=640",
+    "category": "Vegetable",
+    "origin": "Cultivated globally, including Malaysia, China, and the United States",
+    "description": "Carrots are root vegetables known for beta carotene, fiber, and a moderate potassium contribution per serving.",
+    "colorHint": "orange",
+    "potassiumLevel": "Moderate",
+    "potassiumMgPer100g": 320,
+    "potassiumMgPerServing": 195,
+    "servingSize": "1 medium carrot",
+    "confidenceRange": [0.86, 0.95],
+    "nutritionPer100g": {
+      "calories": 41,
+      "carbohydrates": 9.6,
+      "protein": 0.9,
+      "fat": 0.2,
+      "fiber": 2.8,
+      "sugar": 4.7
+    },
+    "vitamins": ["Vitamin A", "Vitamin K1", "Biotin"],
+    "minerals": ["Potassium", "Calcium"],
+    "source": {
+      "name": "USDA FoodData Central",
+      "url": "https://fdc.nal.usda.gov/",
+      "basis": "Per 100 g, raw edible portion unless serving note is shown separately"
+    }
+  },
+  {
+    "id": "long-beans",
+    "name": "Long Beans",
+    "sinhalaName": "මෑ කරල්",
+    "scientificName": "Vigna unguiculata subsp. sesquipedalis",
+    "referenceImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Yard-long%20beans%20(marketed).jpg?width=640",
+    "category": "Vegetable",
+    "origin": "Common in Malaysia, Singapore, Thailand, and Indonesia",
+    "description": "Long beans are slender legumes used across Southeast Asia. They provide fiber, moderate potassium, and a mild earthy taste.",
+    "colorHint": "green",
+    "potassiumLevel": "Moderate",
+    "potassiumMgPer100g": 240,
+    "potassiumMgPerServing": 173,
+    "servingSize": "1 cup chopped long beans",
+    "confidenceRange": [0.79, 0.9],
+    "nutritionPer100g": {
+      "calories": 47,
+      "carbohydrates": 8.4,
+      "protein": 2.8,
+      "fat": 0.4,
+      "fiber": 3.1,
+      "sugar": 2.9
+    },
+    "vitamins": ["Vitamin C", "Folate"],
+    "minerals": ["Potassium", "Magnesium", "Iron"],
+    "source": {
+      "name": "USDA FoodData Central",
+      "url": "https://fdc.nal.usda.gov/",
+      "basis": "Per 100 g, raw edible portion unless serving note is shown separately"
+    }
+  },
+  {
+    "id": "apple",
+    "name": "Apple",
+    "sinhalaName": "ඇපල්",
+    "scientificName": "Malus domestica",
+    "referenceImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Fuji%20apple.jpg?width=640",
+    "category": "Fruit",
+    "origin": "Commonly sourced from the United States, China, New Zealand, and Europe",
+    "description": "Apples are crisp fruits with a lighter potassium profile than bananas, but they still contribute fiber and vitamin C.",
+    "colorHint": "red",
+    "potassiumLevel": "Low",
+    "potassiumMgPer100g": 107,
+    "potassiumMgPerServing": 195,
+    "servingSize": "1 medium apple",
+    "confidenceRange": [0.82, 0.93],
+    "nutritionPer100g": {
+      "calories": 52,
+      "carbohydrates": 13.8,
+      "protein": 0.3,
+      "fat": 0.2,
+      "fiber": 2.4,
+      "sugar": 10.4
+    },
+    "vitamins": ["Vitamin C"],
+    "minerals": ["Potassium"],
+    "source": {
+      "name": "USDA FoodData Central",
+      "url": "https://fdc.nal.usda.gov/",
+      "basis": "Per 100 g, raw edible portion unless serving note is shown separately"
+    }
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "expo": {
+    "name": "Nutrition Tracker",
+    "slug": "nutrition-tracker",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/food-tracker_img.png",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/food-tracker_img.png",
+        "backgroundColor": "#F7F4EA"
+      },
+      "edgeToEdgeEnabled": true
+    },
+    "web": {
+      "favicon": "./assets/food-tracker_img.png"
+    },
+    "plugins": [
+      "expo-image-picker",
+      "expo-font"
+    ]
+  }
+}

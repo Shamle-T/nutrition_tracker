@@ -1,0 +1,39 @@
+Google Cloud Vision Setup
+
+Why this setup exists
+- The mobile app should not contain your Google Cloud Vision API key.
+- The app sends the captured image to a backend proxy.
+- The backend calls Google Cloud Vision and returns labels to the app.
+
+What is already implemented
+- Expo app image-reading support
+- Backend proxy at backend/server.mjs
+- App-side Vision service at src/services/vision.ts
+- Food-label mapping at src/utils/produce-mapping.ts
+
+How to create your Google Cloud Vision key
+1. Create a Google Cloud project.
+2. Enable the Cloud Vision API.
+3. Create an API key for the backend.
+4. Restrict the key to Cloud Vision API only.
+
+How to run the backend
+1. Open a terminal in nutrition_tracker.
+2. Set your API key:
+   PowerShell:
+   $env:GOOGLE_CLOUD_VISION_API_KEY="your-key-here"
+3. Start the server:
+   npm run vision:server
+
+How to connect the mobile app
+- Update src/config/vision.ts
+- Replace http://localhost:8787 with your computer's LAN IP address, for example:
+  http://192.168.1.20:8787
+- Your phone and computer must be able to reach each other on the same network.
+
+Development note
+- If the Vision backend is unavailable, the app falls back to the local catalog recognizer.
+
+Production note
+- For production, deploy the backend to a proper HTTPS host.
+- Do not keep using a local machine URL for released apps.
